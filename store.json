@@ -1,0 +1,32 @@
+{
+  "sample_inventory": true,
+  "hours": "",
+  "transfer_fee": 35,
+  "order_sites": [
+    {
+      "name": "GunBroker",
+      "search_link": "https://www.gunbroker.com/All/search?Keywords={q}",
+      "note": "Marketplace, many sellers"
+    },
+    {
+      "name": "Palmetto State Armory",
+      "search_link": "https://palmettostatearmory.com/catalogsearch/result/?q={q}",
+      "note": "Retailer"
+    },
+    {
+      "name": "Brownells",
+      "search_link": "https://www.brownells.com/search/?k={q}",
+      "note": "Retailer"
+    },
+    {
+      "name": "Bud's Gun Shop",
+      "search_link": "https://www.budsgunshop.com/search.php/type/firearms/q/{q}",
+      "note": "Retailer"
+    },
+    {
+      "name": "Gallery of Guns",
+      "search_link": "https://www.galleryofguns.com/",
+      "note": "Davidson's dealer network: pick The Gun Rack as your pickup store"
+    }
+  ]
+}

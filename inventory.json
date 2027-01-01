@@ -1,0 +1,122 @@
+[
+  {
+    "name": "G19 Gen 5",
+    "make": "Glock",
+    "category": "Handguns",
+    "details": "9mm \u00b7 4.02\" barrel \u00b7 15+1",
+    "price": 549,
+    "stock": "In stock",
+    "photo": "",
+    "featured_order": 1
+  },
+  {
+    "name": "LCP MAX",
+    "make": "Ruger",
+    "category": "Handguns",
+    "details": ".380 ACP \u00b7 2.8\" barrel \u00b7 10+1",
+    "price": 329,
+    "stock": "In stock",
+    "photo": "",
+    "featured_order": 2
+  },
+  {
+    "name": "Security-9",
+    "make": "Ruger",
+    "category": "Handguns",
+    "details": "9mm \u00b7 4\" barrel \u00b7 15+1",
+    "price": 299,
+    "stock": "Only a few left",
+    "photo": "",
+    "featured_order": 5
+  },
+  {
+    "name": "G43X MOS",
+    "make": "Glock",
+    "category": "Handguns",
+    "details": "9mm \u00b7 3.41\" barrel \u00b7 10+1",
+    "price": 499,
+    "stock": "In stock",
+    "photo": "",
+    "featured_order": 6
+  },
+  {
+    "name": "10/22 Carbine",
+    "make": "Ruger",
+    "category": "Rifles",
+    "details": ".22 LR \u00b7 18.5\" barrel",
+    "price": 319,
+    "stock": "In stock",
+    "photo": "",
+    "featured_order": 3
+  },
+  {
+    "name": "American Rifle",
+    "make": "Ruger",
+    "category": "Rifles",
+    "details": ".308 Win \u00b7 22\" barrel",
+    "price": 489,
+    "stock": "Only a few left",
+    "photo": "",
+    "featured_order": 7
+  },
+  {
+    "name": "500 Field",
+    "make": "Mossberg",
+    "category": "Shotguns",
+    "details": "12 ga \u00b7 28\" barrel",
+    "price": 459,
+    "stock": "In stock",
+    "photo": "",
+    "featured_order": 4
+  },
+  {
+    "name": "9mm 115gr FMJ",
+    "make": "Federal",
+    "category": "Ammunition",
+    "details": "Box of 50",
+    "price": 17,
+    "stock": "In stock",
+    "photo": "",
+    "featured_order": 8
+  },
+  {
+    "name": "12 ga Target Load",
+    "make": "Winchester",
+    "category": "Ammunition",
+    "details": "Box of 25",
+    "price": 11,
+    "stock": "In stock",
+    "photo": "",
+    "featured_order": 9
+  },
+  {
+    "name": "Lockable Hard Case",
+    "make": "The Gun Rack",
+    "category": "Accessories",
+    "details": "Fits most handguns",
+    "price": 39,
+    "stock": "In stock",
+    "photo": "",
+    "featured_order": 10
+  },
+  {
+    "name": "GP100 Match Champion",
+    "make": "Ruger",
+    "category": "Handguns",
+    "details": ".357 Mag \u00b7 4.2\" barrel \u00b7 6 rd",
+    "price": null,
+    "stock": "Not in store (special order)",
+    "photo": "",
+    "featured_order": 11
+  },
+  {
+    "name": "Mini-14 Ranch",
+    "make": "Ruger",
+    "category": "Rifles",
+    "details": "5.56 NATO \u00b7 18.5\" barrel",
+    "price": null,
+    "stock": "Not in store (special order)",
+    "photo": "",
+    "featured_order": 12
+  }
+]
