@@ -1,0 +1,86 @@
+# Pages CMS admin for The Gun Rack website. Edit at https://app.pagescms.org
+settings:
+  site:
+    url: https://mitchelljhegarty.github.io/thegunracksite  # switch to https://thegunrackguns.com once the domain points at GitHub
+
+media:
+  input: images
+  output: /images
+  categories: [image]
+  rename: safe
+  maxsize: 5MB
+
+content:
+  - name: inventory
+    label: Inventory
+    icon: Target02
+    type: file
+    path: inventory.json
+    site:
+      path: /
+    list: true
+    fields:
+      - name: name
+        label: Model
+        type: string
+        required: true
+      - name: make
+        label: Brand
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: select
+        options:
+          values: [Handguns, Rifles, Shotguns, Ammunition, Accessories]
+      - name: details
+        label: Details (caliber, barrel, capacity)
+        type: string
+      - name: price
+        label: Price ($), leave blank for special order
+        type: number
+        options:
+          min: 0
+      - name: stock
+        label: Stock
+        type: select
+        options:
+          values: [In stock, Only a few left, Not in store (special order)]
+      - name: photo
+        label: Photo
+        type: image
+      - name: featured_order
+        label: Featured order (1 shows first)
+        type: number
+
+  - name: store
+    label: Store settings
+    icon: Store01
+    type: file
+    path: store.json
+    site:
+      path: /
+    fields:
+      - name: sample_inventory
+        label: Show "Sample listings" badge (turn off once inventory is real)
+        type: boolean
+      - name: hours
+        label: Store hours (one line per day)
+        type: text
+      - name: transfer_fee
+        label: FFL transfer fee ($)
+        type: number
+        options:
+          min: 0
+      - name: order_sites
+        label: Order-to-our-store sites
+        type: object
+        list: true
+        fields:
+          - name: name
+            type: string
+          - name: search_link
+            label: Search link ({q} = the model name)
+            type: string
+          - name: note
+            type: string
